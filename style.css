@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ddd;
+}
+
+.navbar nav a:hover {
+  color: #fff;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  padding: 8px 16px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  background-color: rgba(128, 128, 128, 0.282);
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+.hero-buttons button {
+  padding: 12px 24px;
+  margin-right: 15px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #00c6ff;
+  color: #000;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #00c6ff;
+  color: #00c6ff;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+/* FEATURES */
+.features {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.feature-box {
+  background: rgba(255,255,255,0.08);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* PRICING */
+.pricing {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.price-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+   margin-top: 50px;
+}
+
+.card {
+  background: #fff;
+  color: #000;
+  padding: 30px;
+  border-radius: 20px;
+  width: 280px;
+}
+
+.card ul {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.card button {
+  background: #2c5364;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.highlight {
+  transform: scale(1.05);
+  background: #00c6ff;
+}
+
+/* CTA */
+.cta {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.cta button {
+  padding: 15px 40px;
+  border-radius: 30px;
+  border: none;
+  background: #00c6ff;
+  cursor: pointer;
+  margin-top: 50px;
+}
+
